@@ -3,180 +3,279 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Coletti Serviços Automotivos</title>
+		<title>Coletti Serviços Automotivos | Oficina mecânica em Lençóis Paulista</title>
+		<meta name="description" content="Oficina mecânica em Lençóis Paulista com experiência desde 1997. Serviço completo, preço justo e transparência: freios, suspensão, embreagem, injeção eletrônica, revisão e mais." />
+		<meta name="theme-color" content="#0e0e10" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="pt_BR" />
+		<meta property="og:site_name" content="Coletti Serviços Automotivos" />
+		<meta property="og:title" content="Coletti Serviços Automotivos | Oficina mecânica em Lençóis Paulista" />
+		<meta property="og:description" content="Oficina mecânica em Lençóis Paulista com experiência desde 1997. Serviço completo, preço justo e transparência: freios, suspensão, embreagem, injeção eletrônica, revisão e mais." />
+		<meta property="og:image" content="assets/images/car-repair.jpg" />
 		<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+		<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="preload" href="assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="css/style.css" />
-		<script type="module" src="js/main.js" defer></script>
+		<script>
+			document.documentElement.classList.add('js')
+		</script>
+		<script type="module" src="js/main.js"></script>
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "AutoRepair",
+				"name": "Coletti Serviços Automotivos",
+				"foundingDate": "1997",
+				"telephone": "+55 14 99118-7264",
+				"image": "assets/images/mechanical-workshop.jpg",
+				"logo": "assets/images/logo.png",
+				"address": {
+					"@type": "PostalAddress",
+					"streetAddress": "R. Guaianazes, 725 - Jardim Monte Azul",
+					"addressLocality": "Lençóis Paulista",
+					"addressRegion": "SP",
+					"postalCode": "18682-760",
+					"addressCountry": "BR"
+				},
+				"sameAs": ["https://www.instagram.com/coletti_servicos_automotivos/"]
+			}
+		</script>
 	</head>
 	<body>
-		<header id="header" class="header-background">
-			<a href="/">
-				<img id="logo" src="assets/images/logo.png" alt="Logo da empresa Coletti Serviços Automotivos" />
-			</a>
-			<nav id="nav">
-				<a class="nav-item" href="#hero">Início</a>
-				<a class="nav-item" href="#about">Sobre</a>
-				<a class="nav-item" href="#services">Serviços</a>
-				<a class="nav-item" href="#contact">Contato</a>
-			</nav>
-			<button id="open-hamburger-menu" class="ghost-button" aria-expanded="false" role="button">
-				<span class="hamburger-line"></span>
-				<span class="hamburger-line"></span>
-				<span class="hamburger-line"></span>
-			</button>
+		<a class="skip-link" href="#main">Pular para o conteúdo</a>
+		<header id="header">
+			<div class="container header-inner">
+				<a href="index.html" aria-label="Coletti Serviços Automotivos – página inicial">
+					<img id="logo" src="assets/images/logo.png" alt="Logo da Coletti Serviços Automotivos" width="92" height="46" />
+				</a>
+				<nav id="nav" aria-label="Navegação principal">
+					<ul class="nav-list">
+						<li><a class="nav-item" href="index.html" aria-current="page">Início</a></li>
+						<li><a class="nav-item" href="sobre.html">Sobre</a></li>
+						<li><a class="nav-item" href="servicos.html">Serviços</a></li>
+						<li><a class="nav-item" href="contato.html">Contato</a></li>
+					</ul>
+				</nav>
+				<button id="open-hamburger-menu" class="ghost-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="backdrop">
+					<span class="hamburger-line"></span>
+					<span class="hamburger-line"></span>
+					<span class="hamburger-line"></span>
+				</button>
+			</div>
 		</header>
 		<div id="backdrop">
-			<nav id="mobile-nav">
+			<nav id="mobile-nav" aria-label="Navegação mobile">
 				<div id="mobile-nav-header">
-					<button id="close-hamburger-menu" class="ghost-button" role="button">
-						<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16">
-							<path fill="currentColor" d="m16 0l-1 .01L8 7L1 .01L0 0v1l7 7l-7 7v1h1l7-7l7 7h1v-1L9 8l7-7z" />
-						</svg>
+					<img src="assets/images/logo.png" alt="" width="92" height="46" />
+					<button id="close-hamburger-menu" class="ghost-button" type="button" aria-label="Fechar menu">
+						<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
 					</button>
 				</div>
-				<a class="mobile-nav-item" href="#hero">Início</a>
-				<a class="mobile-nav-item" href="#about">Sobre</a>
-				<a class="mobile-nav-item" href="#services">Serviços</a>
-				<a class="mobile-nav-item" href="#contact">Contato</a>
+				<ul class="mobile-nav-list">
+					<li><a class="mobile-nav-item" href="index.html" aria-current="page">Início</a></li>
+					<li><a class="mobile-nav-item" href="sobre.html">Sobre</a></li>
+					<li><a class="mobile-nav-item" href="servicos.html">Serviços</a></li>
+					<li><a class="mobile-nav-item" href="contato.html">Contato</a></li>
+				</ul>
+				<div class="mobile-nav-footer">
+					<p class="paragraph">R. Guaianazes, 725 – Jardim Monte Azul<br />Lençóis Paulista – SP, 18682&#8209;760</p>
+					<a class="button button-whatsapp" href="https://wa.me/5514991187264?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." rel="noopener noreferrer" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /><path d="M9.2 8.6c-.4 1.5.3 3.3 1.6 4.6s3.1 2 4.6 1.6l.6-1.4-1.7-.9-.9.7a3.9 3.9 0 0 1-2.1-2.1l.7-.9-.9-1.7Z" /></svg> Chamar no WhatsApp</a>
+					<a class="button button-outline" href="tel:+5514991187264"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></svg> (14) 99118-7264</a>
+				</div>
 			</nav>
 		</div>
-		<section id="hero" class="section">
-			<div class="container">
-				<h1 id="headline">Seu carro em boas mãos</h1>
-				<h2 id="sub-headline">Serviço completo, preço justo e transparência</h2>
-				<a class="button" href="#contact">Entrar em contato</a>
-			</div>
-		</section>
-		<section id="about" class="section">
-			<div class="container">
-				<img id="facade-photo" src="assets/images/mechanical-workshop.jpg" alt="Fachada da oficina Coletti Serviços Automotivos" />
-				<div class="content-area">
-					<h3 class="primary-title">Nossa história</h3>
-					<div class="text-area">
-						<p class="paragraph">
-							A Coletti Serviços Automotivos começou sua jornada em 1997 com o objetivo de oferecer serviços de alta qualidade com atendimento personalizado. Desde o
-							início, a nossa oficina se destacou pela dedicação e pelo cuidado em cada detalhe, garantindo que seu veículo estivesse nas melhores mãos.
-						</p>
-						<p class="paragraph">
-							Com mais de 25 anos de experiência, a Coletti Serviços Automotivos utiliza tecnologia de ponta para garantir diagnósticos precisos e soluções eficazes
-							para o seu carro. O que nos distingue não é só nossa experiência, mas também a transparência em todo o processo. Aqui, você sabe exatamente o que é
-							feito com o seu veículo e porque cada decisão é tomada.
-						</p>
-						<p class="paragraph">
-							Nosso compromisso vai além de simplesmente reparar um carro. Queremos estabelecer uma relação de confiança, em que cada cliente saiba que está recebendo
-							o melhor serviço, com dedicação e respeito ao seu veículo.
-						</p>
-						<p class="paragraph">
-							Venha nos visitar e experimente a diferença de ser atendido por quem entende do assunto e cuida do seu carro com total atenção e profissionalismo.
-						</p>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section id="services" class="section">
-			<div class="container">
-				<h3 class="primary-title">Serviços</h3>
-				<div class="text-area">
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Balanceamento.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Embreagem.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Freios.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Injeção eletrônica.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Limpeza de bicos.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Limpeza de filtro.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Revisão.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Suspensão.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Troca de correias.</p>
-					</span>
-					<span class="topic">
-						<span class="point">&bull;</span>
-						<p class="paragraph">Troca de óleo e filtro.</p>
-					</span>
-				</div>
-			</div>
-		</section>
-		<section id="contact" class="section">
-			<div class="container">
-				<h3 class="primary-title">Entre em contato</h3>
-				<div class="text-area">
-					<div class="info-area">
-						<h4 class="secondary-title">Endereço</h4>
-						<div class="topic">
-							<div class="icon-wrapper">
-								<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
-									<path
-										fill="currentColor"
-										d="M128 66a38 38 0 1 0 38 38a38 38 0 0 0-38-38m0 64a26 26 0 1 1 26-26a26 26 0 0 1-26 26m0-112a86.1 86.1 0 0 0-86 86c0 30.91 14.34 63.74 41.47 94.94a252.3 252.3 0 0 0 41.09 38a6 6 0 0 0 6.88 0a252.3 252.3 0 0 0 41.09-38c27.13-31.2 41.47-64 41.47-94.94a86.1 86.1 0 0 0-86-86m0 206.51C113 212.93 54 163.62 54 104a74 74 0 0 1 148 0c0 59.62-59 108.93-74 120.51"
-									/>
-								</svg>
-							</div>
-							<p class="paragraph">R. Guaianazes, 725 - Jardim Monte Azul, Lençóis Paulista - SP, 18682-760</p>
+		<main id="main">
+			<section id="hero">
+				<div class="container">
+					<div class="hero-content">
+						<span class="eyebrow">Desde 1997 · Agora em Lençóis Paulista</span>
+						<h1 id="headline" class="display-title">Seu carro em <span class="highlight">boas mãos</span></h1>
+						<p id="sub-headline">Serviço completo, preço justo e transparência em cada etapa do atendimento.</p>
+						<div class="button-group">
+							<a class="button" href="https://wa.me/5514991187264?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." rel="noopener noreferrer" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /><path d="M9.2 8.6c-.4 1.5.3 3.3 1.6 4.6s3.1 2 4.6 1.6l.6-1.4-1.7-.9-.9.7a3.9 3.9 0 0 1-2.1-2.1l.7-.9-.9-1.7Z" /></svg> Chamar no WhatsApp</a>
+							<a class="button button-outline" href="servicos.html">Ver serviços</a>
 						</div>
 					</div>
-					<div class="info-area">
-						<h4 class="secondary-title">Telefone</h4>
-						<div class="topic">
-							<div class="icon-wrapper">
-								<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
-									<path
-										fill="currentColor"
-										d="M19.5 22a1.5 1.5 0 0 0 1.5-1.5V17a1.5 1.5 0 0 0-1.5-1.5c-1.17 0-2.32-.18-3.42-.55a1.51 1.51 0 0 0-1.52.37l-1.44 1.44a14.77 14.77 0 0 1-5.89-5.89l1.43-1.43c.41-.39.56-.97.38-1.53c-.36-1.09-.54-2.24-.54-3.41A1.5 1.5 0 0 0 7 3H3.5A1.5 1.5 0 0 0 2 4.5C2 14.15 9.85 22 19.5 22M3.5 4H7a.5.5 0 0 1 .5.5c0 1.28.2 2.53.59 3.72c.05.14.04.34-.12.5L6 10.68c1.65 3.23 4.07 5.65 7.31 7.32l1.95-1.97c.14-.14.33-.18.51-.13c1.2.4 2.45.6 3.73.6a.5.5 0 0 1 .5.5v3.5a.5.5 0 0 1-.5.5C10.4 21 3 13.6 3 4.5a.5.5 0 0 1 .5-.5"
-									/>
-								</svg>
-							</div>
-							<p class="paragraph">(14) 99118-7264</p>
-						</div>
+				</div>
+			</section>
+
+			<section class="stats" aria-label="Números da Coletti">
+				<div class="container">
+					<ul class="stats-list">
+						<li class="stat">
+							<span class="stat-value">1997</span>
+							<span class="stat-label">Ano de fundação</span>
+						</li>
+						<li class="stat">
+							<span class="stat-value">25<span class="highlight">+</span></span>
+							<span class="stat-label">Anos de experiência</span>
+						</li>
+						<li class="stat">
+							<span class="stat-value">10</span>
+							<span class="stat-label">Serviços especializados</span>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="section">
+				<div class="container">
+					<div class="section-header centered reveal">
+						<span class="eyebrow">Por que a Coletti</span>
+						<h2 class="primary-title">Confiança construída em cada detalhe</h2>
+						<p class="lead">Mais do que consertar carros, queremos uma relação duradoura com cada cliente.</p>
 					</div>
-					<div class="info-area">
-						<h4 class="secondary-title">Redes sociais</h4>
-						<p class="paragraph">
-							<a class="icon-button" href="https://www.instagram.com/coletti_servicos_automotivos/" rel="noopener noreferrer" target="_blank">
-								<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
-									<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" color="currentColor">
-										<path
-											d="M2.5 12c0-4.478 0-6.718 1.391-8.109S7.521 2.5 12 2.5c4.478 0 6.718 0 8.109 1.391S21.5 7.521 21.5 12c0 4.478 0 6.718-1.391 8.109S16.479 21.5 12 21.5c-4.478 0-6.718 0-8.109-1.391S2.5 16.479 2.5 12"
-										/>
-										<path d="M16.5 12a4.5 4.5 0 1 1-9 0a4.5 4.5 0 0 1 9 0m1.008-5.5h-.01" />
-									</g>
-								</svg>
-							</a>
-						</p>
+					<div class="grid grid-3">
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" /></svg></div>
+							<h3 class="secondary-title">Transparência</h3>
+							<p class="paragraph">Você sabe exatamente o que é feito no seu veículo e por que cada decisão é tomada.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" /><rect x="9" y="9" width="6" height="6" /><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" /></svg></div>
+							<h3 class="secondary-title">Tecnologia de ponta</h3>
+							<p class="paragraph">Equipamentos modernos para diagnósticos precisos e soluções eficazes.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.5 16 10 13 13a2.1 2.1 0 0 1-3-3l3.6-3.6a2 2 0 0 1 1.4-.6H18l3 3v5.2Z" /><path d="m3 9 3-3h3l1 1" /><path d="M3 9v5l6 6a1.5 1.5 0 0 0 2.1-2.1" /><path d="m13 19 1 1a1.5 1.5 0 0 0 2.1-2.1" /><path d="m15.5 16.5 1 1a1.5 1.5 0 0 0 2.1-2.1l-1.1-1" /></svg></div>
+							<h3 class="secondary-title">Atendimento personalizado</h3>
+							<p class="paragraph">Cuidado e dedicação em cada detalhe, com respeito ao seu carro e ao seu tempo.</p>
+						</article>
 					</div>
 				</div>
-			</div>
-		</section>
+			</section>
+
+			<section class="section section-muted">
+				<div class="container">
+					<div class="split">
+						<div class="media-frame reveal">
+							<img src="assets/images/mechanical-workshop.jpg" alt="Fachada da oficina Coletti Serviços Automotivos" width="300" height="223" loading="lazy" />
+							<div class="media-badge">
+								<strong>25+</strong>
+								<span>anos de história</span>
+							</div>
+						</div>
+						<div class="text-area reveal">
+							<span class="eyebrow">Sobre nós</span>
+							<h2 class="primary-title">Uma oficina de confiança desde 1997</h2>
+							<p class="paragraph">
+								A Coletti Serviços Automotivos nasceu com o objetivo de oferecer serviços de alta qualidade com atendimento personalizado. Desde o início, nos
+								destacamos pela dedicação e pelo cuidado em cada detalhe.
+							</p>
+							<ul class="check-list">
+								<li><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m8.5 12 2.5 2.5 4.5-5" /></svg><span>Diagnóstico preciso antes de qualquer reparo</span></li>
+								<li><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m8.5 12 2.5 2.5 4.5-5" /></svg><span>Orçamento explicado e aprovado por você</span></li>
+								<li><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m8.5 12 2.5 2.5 4.5-5" /></svg><span>Equipe experiente e comprometida</span></li>
+							</ul>
+							<div>
+								<a class="text-link" href="sobre.html">Conheça nossa história <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="section">
+				<div class="container">
+					<div class="section-header reveal">
+						<span class="eyebrow">Serviços</span>
+						<h2 class="primary-title">O que fazemos pelo seu carro</h2>
+						<p class="lead">Da manutenção preventiva ao reparo, cuidamos de tudo com o mesmo padrão de qualidade.</p>
+					</div>
+					<div class="grid grid-3">
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="2" /><path d="M7.5 5.5A8 8 0 0 0 5 17" stroke-width="3" /></svg></div>
+							<h3 class="secondary-title">Freios</h3>
+							<p class="paragraph">Revisão e troca de pastilhas, discos, lonas e fluido para garantir frenagens seguras e eficientes.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3" /><path d="M8 5h8" /><path d="m8 8 8 2-8 2 8 2-8 2" /><path d="M8 19h8" /><path d="M12 19v3" /></svg></div>
+							<h3 class="secondary-title">Suspensão</h3>
+							<p class="paragraph">Avaliação e reparo de amortecedores, molas, buchas e pivôs para mais estabilidade e conforto ao dirigir.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8" /><path d="M10 3v4M14 3v4" /><rect x="8" y="7" width="8" height="8" rx="1" /><path d="M12 15v3" /><path d="m9 21 3-3 3 3" /></svg></div>
+							<h3 class="secondary-title">Injeção eletrônica</h3>
+							<p class="paragraph">Leitura de falhas com scanner e ajuste do sistema de injeção para melhor desempenho e consumo.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="18" rx="2" /><path d="M9 2h6v4H9z" /><path d="m9 14 2 2 4-4" /></svg></div>
+							<h3 class="secondary-title">Revisão</h3>
+							<p class="paragraph">Checagem completa dos principais itens do veículo, com relatório claro do que precisa de atenção agora e depois.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1.5" /><path d="M12 3v2M12 19v2M3 12h2M19 12h2" /></svg></div>
+							<h3 class="secondary-title">Embreagem</h3>
+							<p class="paragraph">Diagnóstico e substituição do conjunto de embreagem para trocas de marcha suaves e sem trancos ou patinação.</p>
+						</article>
+						<article class="card reveal">
+							<div class="icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h3l2-2h6l3 3 4-2-5 9H6a3 3 0 0 1-3-3Z" /><path d="M20.5 15.5s1.5 1.6 1.5 2.7a1.5 1.5 0 0 1-3 0c0-1.1 1.5-2.7 1.5-2.7Z" /><path d="M10 7V4M8 4h4" /></svg></div>
+							<h3 class="secondary-title">Troca de óleo e filtro</h3>
+							<p class="paragraph">Troca de óleo e filtro conforme a especificação do fabricante para proteger e prolongar a vida do motor.</p>
+						</article>
+					</div>
+					<div class="section-footer reveal">
+						<a class="text-link" href="servicos.html">Ver todos os serviços <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+					</div>
+				</div>
+			</section>
+
+			<section class="cta">
+				<div class="container reveal">
+					<div class="cta-text">
+						<h2 class="primary-title">Seu carro precisa de atenção?</h2>
+						<p class="paragraph">Fale com a nossa equipe e agende uma avaliação. Explicamos cada etapa antes de qualquer serviço.</p>
+					</div>
+					<div class="button-group">
+						<a class="button button-light" href="https://wa.me/5514991187264?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." rel="noopener noreferrer" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /><path d="M9.2 8.6c-.4 1.5.3 3.3 1.6 4.6s3.1 2 4.6 1.6l.6-1.4-1.7-.9-.9.7a3.9 3.9 0 0 1-2.1-2.1l.7-.9-.9-1.7Z" /></svg> Chamar no WhatsApp</a>
+						<a class="button button-outline" href="contato.html">Outros contatos</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<a class="whatsapp-float" href="https://wa.me/5514991187264?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." rel="noopener noreferrer" target="_blank" aria-label="Conversar no WhatsApp">
+			<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /><path d="M9.2 8.6c-.4 1.5.3 3.3 1.6 4.6s3.1 2 4.6 1.6l.6-1.4-1.7-.9-.9.7a3.9 3.9 0 0 1-2.1-2.1l.7-.9-.9-1.7Z" /></svg>
+		</a>
 		<footer id="footer">
 			<div class="container">
-				<p class="paragraph">Copyright © 2025 Coletti Serviços Automotivos. Todos os direitos reservados.</p>
-				<p class="paragraph">
-					Desenvolvido por
-					<a class="discrete-link" href="https://www.linkedin.com/in/felipecolettii/" rel="noopener noreferrer" target="_blank"> Felipe Coletti </a>
-				</p>
+				<div class="footer-grid">
+					<div class="footer-brand">
+						<img src="assets/images/logo.png" alt="Coletti Serviços Automotivos" width="92" height="46" loading="lazy" />
+						<p>Desde 1997 cuidando do seu carro com qualidade, tecnologia e total transparência. Agora em Lençóis Paulista.</p>
+						<ul class="social-list">
+							<li>
+								<a class="icon-button" href="https://www.instagram.com/coletti_servicos_automotivos/" rel="noopener noreferrer" target="_blank" aria-label="Instagram da Coletti Serviços Automotivos">
+									<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div>
+						<h2 class="footer-title">Navegação</h2>
+						<ul class="footer-list">
+						<li><a href="index.html">Início</a></li>
+						<li><a href="sobre.html">Sobre</a></li>
+						<li><a href="servicos.html">Serviços</a></li>
+						<li><a href="contato.html">Contato</a></li>
+						</ul>
+					</div>
+					<div>
+						<h2 class="footer-title">Contato</h2>
+						<ul class="footer-list footer-contact">
+							<li><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg><a href="https://www.google.com/maps/search/?api=1&query=R.+Guaianazes,+725+-+Jardim+Monte+Azul,+Lençóis+Paulista+-+SP,+18682-760" rel="noopener noreferrer" target="_blank">R. Guaianazes, 725 – Jardim Monte Azul<br />Lençóis Paulista – SP, 18682&#8209;760</a></li>
+							<li><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></svg><a href="tel:+5514991187264">(14) 99118-7264</a></li>
+							<li><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /><path d="M9.2 8.6c-.4 1.5.3 3.3 1.6 4.6s3.1 2 4.6 1.6l.6-1.4-1.7-.9-.9.7a3.9 3.9 0 0 1-2.1-2.1l.7-.9-.9-1.7Z" /></svg><a href="https://wa.me/5514991187264?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." rel="noopener noreferrer" target="_blank">WhatsApp</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<p>Copyright © <span data-current-year>2026</span> Coletti Serviços Automotivos. Todos os direitos reservados.</p>
+					<p>
+						Desenvolvido por
+						<a class="discrete-link" href="https://www.linkedin.com/in/felipecolettii/" rel="noopener noreferrer" target="_blank">Felipe Coletti</a>
+					</p>
+				</div>
 			</div>
 		</footer>
 	</body>

@@ -1,11 +1,10 @@
 const header = document.getElementById('header')
 
-export const setupHeader = () => {
-	if (header.classList.contains('header-background') && window.scrollY === 0) {
-		header.classList.remove('header-background')
-	}
+const updateHeader = () => {
+	header.classList.toggle('header-background', window.scrollY > 0)
+}
 
-	window.addEventListener('scroll', function () {
-		header.classList.toggle('header-background', window.scrollY > 0)
-	})
+export const setupHeader = () => {
+	updateHeader()
+	window.addEventListener('scroll', updateHeader, { passive: true })
 }

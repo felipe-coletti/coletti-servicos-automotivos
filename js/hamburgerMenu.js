@@ -1,23 +1,43 @@
 const openMenuButton = document.getElementById('open-hamburger-menu')
-const menuBackdrop = document.getElementById('backdrop')
 const closeMenuButton = document.getElementById('close-hamburger-menu')
+const menuBackdrop = document.getElementById('backdrop')
 const menuLinks = document.querySelectorAll('.mobile-nav-item')
 
-const toggleMobileMenu = () => {
-	const isOpen = menuBackdrop.classList.contains('open')
+const isMenuOpen = () => menuBackdrop.classList.contains('open')
 
-	menuBackdrop.classList.toggle('open', !isOpen)
+const setMenuState = open => {
+	menuBackdrop.classList.toggle('open', open)
+	document.body.classList.toggle('no-scroll', open)
+	openMenuButton.setAttribute('aria-expanded', String(open))
 
-	openMenuButton.setAttribute('aria-expanded', String(!isOpen))
+	if (open) {
+		closeMenuButton.focus()
+	} else {
+		openMenuButton.focus({ preventScroll: true })
+	}
 }
 
 export const setupMobileMenu = () => {
-	openMenuButton.addEventListener('click', toggleMobileMenu)
+	openMenuButton.addEventListener('click', () => setMenuState(true))
+	closeMenuButton.addEventListener('click', () => setMenuState(false))
+
 	menuBackdrop.addEventListener('click', e => {
 		if (e.target === e.currentTarget) {
-			toggleMobileMenu()
+			setMenuState(false)
 		}
 	})
-	closeMenuButton.addEventListener('click', toggleMobileMenu)
-	menuLinks.forEach(link => link.addEventListener('click', toggleMobileMenu))
+
+	menuLinks.forEach(link => link.addEventListener('click', () => setMenuState(false)))
+
+	document.addEventListener('keydown', e => {
+		if (e.key === 'Escape' && isMenuOpen()) {
+			setMenuState(false)
+		}
+	})
+
+	window.matchMedia('(min-width: 861px)').addEventListener('change', e => {
+		if (e.matches && isMenuOpen()) {
+			setMenuState(false)
+		}
+	})
 }
